@@ -1,0 +1,12 @@
+<?php
+$servidor = "localhost";
+$usuario = "root"
+$password = "";
+$base_datos = "hospital_bd";
+
+$conn = new mysqli(Servidor, $usuario, $password, $base_datos);
+
+if ($coon->conect_error){
+    die("Eror de conexion: " . $conn->connect_error);
+}
+?>
